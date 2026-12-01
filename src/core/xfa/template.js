@@ -102,7 +102,7 @@ import {
   getStringOption,
   HTMLResult,
 } from "./utils.js";
-import { fromBase64Util, SVG_NS, Util, warn } from "../../shared/util.js";
+import { fromBase64Util, Util, warn } from "../../shared/util.js";
 import { getMetrics } from "./fonts.js";
 import { recoverJsURL } from "../core_utils.js";
 import { searchNode } from "./som.js";

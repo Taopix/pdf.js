@@ -1338,6 +1338,7 @@ export {
   FONT_IDENTITY_MATRIX,
   FormatError,
   fromBase64Util,
+  getModificationDate,
   getUuid,
   getVerbosityLevel,
   hexNumbers,
